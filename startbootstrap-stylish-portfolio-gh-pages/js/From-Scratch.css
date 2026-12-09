@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 5vw;
+    background-color: #f6a8c5;
+    color: #38212c;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    color: #4a172d;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0 auto 24px;
+    max-width: 900px;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    text-align: center;
+}
+
+h2 {
+    margin: 0 0 16px;
+    font-size: 1.8rem;
+}
+
+h3 {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+}
+
+a {
+    color: #771b48;
+}
+
+nav,
+main {
+    display: block;
+    width: min(100%, 900px);
+    margin: 0 auto 24px;
+}
+
+nav {
+    padding: 18px 24px;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.72);
+}
+
+nav h2 {
+    font-size: 1.25rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.photo-panel,
+.review-panel,
+.video-panel {
+    margin-bottom: 28px;
+    padding: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.62);
+}
+
+.photo-panel figure {
+    margin: 0;
+    text-align: center;
+}
+
+.photo-panel img {
+    display: block;
+    width: min(100%, 592px);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.review-panel ol {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding-left: 32px;
+}
+
+.cookie-card {
+    padding: 16px 20px;
+    border: 1px solid #e7a0b9;
+    border-radius: 10px;
+    background-color: #fff9fb;
+}
+
+.cookie-card ul {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.video-panel {
+    overflow: hidden;
+}
+
+.tableau-panel {
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    background-color: #fff;
+}
+
+.tableau-panel iframe {
+    display: block;
+    width: 100%;
+    height: clamp(560px, 85vh, 900px);
+    border: 0;
+}
+
+.video-panel iframe {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 8px;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 24px 4vw;
+    }
+
+    .photo-panel,
+    .review-panel,
+    .video-panel {
+        padding: 14px;
+    }
+}
